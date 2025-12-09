@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicTacToe</title>
+    <link rel="stylesheet" href="tic.css">
+</head>
+<h1 style="text-align: center; font-family: Verdana, Geneva, Tahoma, sans-serif; background-image: radial-gradient(beige,white); margin: auto; border-radius: 10px;">TIC TAC TOE!</h1>
+
+
+<body>
+    <div class="root">
+
+        <button id="str" class="start">START!</button>
+        <div><p class="stat">Choose Player:</p></div>
+            <select class="opt" id="first">
+                <!-- <option value="" selected></option> -->
+                <option value="X"><i>X</i></option>
+                <option value="O"><i>O</i></option>
+            </select>
+            <button id="confirm">Confirm</button>
+            <h3 id="win"></h3>
+        
+        <div class="cont">
+            <div class="box"><button cell="0" id="cell0" class="move"></button></div>
+            <div class="box"><button cell="1" id="cell1" class="move"></button></div>
+            <div class="box"><button cell="2" id="cell2" class="move"></button></div>
+            <div class="box"><button cell="3" id="cell3" class="move"></button></div>
+            <div class="box"><button cell="4" id="cell4" class="move"></button></div>
+            <div class="box"><button cell="5" id="cell5" class="move"></button></div>
+            <div class="box"><button cell="6" id="cell6" class="move"></button></div>
+            <div class="box"><button cell="7" id="cell7" class="move"></button></div>
+            <div class="box"><button cell="8" id="cell8" class="move"></button></div>
+            <div id="row1" class="strike strikerow1"></div>
+            <div id="row2" class="strike strikerow2"></div>
+            <div id="row3" class="strike strikerow3"></div>
+            <div id="col1" class="strike strikecol1"></div>
+            <div id="col2" class="strike strikecol2"></div>
+            <div id="col3" class="strike strikecol3"></div>
+            <div id="diag1" class="strike strikediag1"></div>
+            <div id="diag2" class="strike strikediag2"></div>       
+        </div>
+        <h5>PLAYER INFO:</h5>
+        <p id="st"></p>
+        <p id="info" class="info"></p>
+        <div class="reset"><button id="reset">RESET Board</button></div>
+    </div>
+    <script src="tic.js"></script>    
+</body>
+</html>
